@@ -1,40 +1,84 @@
 {
   "duration": 12.486531,
-  "fps": 30,
+  "fps": 24,
   "resolution": [
-    1280,
-    720
+    960,
+    540
   ],
   "scenes": [
     {
       "start": 0,
       "end": 1.93,
-      "lyric": "Случайно наступил на шприц (fuck)"
+      "lyric": "Случайно наступил на шприц (fuck)",
+      "word_hits": [
+        0.02,
+        0.34,
+        0.75,
+        1.48
+      ],
+      "visual": "Syringe cutout, moving sneaker photo card, impact flash, fractured parts and red impact rings"
     },
     {
       "start": 1.93,
       "end": 4.02,
-      "lyric": "Это было недолго (это не долго)"
+      "lyric": "Это было недолго (это не долго)",
+      "word_hits": [
+        1.96,
+        2.52,
+        3.3
+      ],
+      "visual": "Rotating clock/photo card, concentric red rings and kinetic paper typography"
     },
     {
       "start": 4.02,
       "end": 6.05,
-      "lyric": "И мой звучок ебашит по колонкам"
+      "lyric": "И мой звучок ебашит по колонкам",
+      "word_hits": [
+        4.05,
+        4.48,
+        4.98,
+        5.52
+      ],
+      "visual": "Speaker cutout, audio-reactive pulse, bass rings and frequency bars"
     },
     {
       "start": 6.05,
       "end": 8.42,
-      "lyric": "Скажи, насколько сильно ты меня любишь (насколько)"
+      "lyric": "Скажи, насколько сильно ты меня любишь (насколько)",
+      "word_hits": [
+        6.08,
+        6.46,
+        6.93,
+        7.37,
+        7.78,
+        8.13
+      ],
+      "visual": "Couple photo card, rotating chrome ring and animated heart"
     },
     {
       "start": 8.42,
       "end": 10.36,
-      "lyric": "Настолько, что хочешь ребёнка (ребёнка)"
+      "lyric": "Настолько, что хочешь ребёнка (ребёнка)",
+      "word_hits": [
+        8.43,
+        8.93,
+        9.5,
+        10.03
+      ],
+      "visual": "Ultrasound photo card, scanning beam and red annotation rings"
     },
     {
       "start": 10.36,
       "end": 12.486531,
-      "lyric": "Блять, да я сам ещё ребёнок (а)"
+      "lyric": "Блять, да я сам ещё ребёнок (а)",
+      "word_hits": [
+        10.39,
+        10.79,
+        11.18,
+        11.52,
+        12.13
+      ],
+      "visual": "Baby photo card, target rings, bouncing crown and final kinetic type"
     }
   ]
 }
